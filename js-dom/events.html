@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Events Practice</title>
+    <style>
+      body { font-family: sans-serif; max-width: 600px; margin: 40
+      px auto; }
+      .box { width: 200px; height: 100px; background: #E3F2FD; 
+      border: 2px solid #1976D2;
+      display: flex; align-items: center; justify-content:
+      center;
+      margin: 20px 0; cursor: pointer; border-radius: 8px;
+      }
+      .box:hover { background: #BBDEFB; }
+      #log { background: #F5F5F5; padding: 12px; border-radius: 6p
+      x;
+      font-family: monospace; font-size: 13px; min-height:
+      100px;
+      max-height: 200px; overflow-y: auto; }
+    </style>
+  </head>
+  <body>
+    <h1>Event Handling</h1>
+    <div class="box" id="click-box">Click Me</div>
+    <form id="name-form">
+      <label for="username">Name:</label>
+      <input
+        type="text"
+        id="username"
+        placeholder="Type yourname"
+      />
+      <button type="submit">Submit</button>
+    </form>
+    <h3>Event Log:</h3>
+    <div id="log"></div>
+    <script src="events.js"></script>
+  </body>
+</html>
